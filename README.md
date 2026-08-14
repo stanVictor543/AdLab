@@ -31,4 +31,9 @@ This project simulates a real-world corporate IT environment. The goal of this l
 - **[See Artifact: GPO_Report.html]**
 
 ## 📸 Project Screenshots
-*(Include your screenshots here by dragging and dropping them into the README editor!)*
+<img width="1024" height="768" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/e3d23694-d61a-4041-9b33-50b73101de8f" />
+<img width="1024" height="768" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/3f233161-0f25-4fe0-984a-efba215587ba" />
+<img width="1024" height="768" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/89833c8e-39c8-48a1-91ad-aa732d78df95" />
+<img width="1024" height="768" alt="AccountBlocked" src="https://github.com/user-attachments/assets/aa2d9d98-d06e-4531-bc70-3616a3d568fa" />
+<img width="1024" height="768" alt="ADUC Proprieties" src="https://github.com/user-attachments/assets/ba486381-1fec-4c7d-b1c7-4cfa4b0c01a4" />
+
