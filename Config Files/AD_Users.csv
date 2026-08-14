@@ -1,0 +1,6 @@
+#TYPE Selected.Microsoft.ActiveDirectory.Management.ADUser
+"Name","SamAccountName","Enabled","LockedOut","PasswordLastSet"
+"Administrator","Administrator","True","False","8/10/2026 4:55:21 AM"
+"Guest","Guest","False","False",
+"krbtgt","krbtgt","False","False","8/13/2026 10:46:12 AM"
+"Voicu Alin","vAlin","True","True","8/13/2026 10:53:08 AM"
